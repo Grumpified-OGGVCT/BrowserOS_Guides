@@ -53,7 +53,7 @@ If you improve one of these adapted workflows:
 
 - **Total Skills in Source**: 107+
 - **Extracted for BrowserOS**: 918
-- **Last Updated**: 2026-11-29
+- **Last Updated**: 2026-11-30
 
 ## Categories Extracted
 
@@ -68,5 +68,5 @@ If you improve one of these adapted workflows:
 
 ---
 
-*Automatically generated on 2026-11-29 09:36:49 UTC*  
+*Automatically generated on 2026-11-30 10:45:42 UTC*  
 *Source: [awesome-claude-skills](https://github.com/Grumpified-OGGVCT/awesome-claude-skills)*
